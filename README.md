@@ -300,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/PoojaK-K/leetcode/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/PoojaK-K/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/PoojaK-K/leetcode/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/PoojaK-K/leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -409,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PoojaK-K/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2076-process-restricted-friend-requests](https://github.com/PoojaK-K/leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/PoojaK-K/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
